@@ -1,0 +1,20 @@
+{
+  "packageType": "app",
+  "appName": "NetMirror",
+  "appPath": "app/index.html",
+  "keys": []
+}
+
+NetMirror - TizenBrew application module
+
+Files:
+- package.json: TizenBrew application module metadata
+- app/index.html: redirects directly to https://net11.cc/home
+
+The module opens the website directly; it does not embed it in an iframe.
+It does not bypass website login, Cloudflare checks, DRM, regional restrictions,
+or any browser/site limitations.
+
+Import/install this module using the module installation workflow supported by
+ your TizenBrew setup. If your TizenBrew version expects a Git repository URL
+rather than a ZIP, publish this folder as a repository and use that repository URL.    
